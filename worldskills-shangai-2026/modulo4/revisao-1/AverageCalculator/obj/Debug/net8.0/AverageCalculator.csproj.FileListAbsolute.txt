@@ -1,0 +1,14 @@
+C:\Users\joaom\OneDrive\Desktop\Revisao\RevisaoModulo4\AverageCalculator\bin\Debug\net8.0\AverageCalculator.exe
+C:\Users\joaom\OneDrive\Desktop\Revisao\RevisaoModulo4\AverageCalculator\bin\Debug\net8.0\AverageCalculator.deps.json
+C:\Users\joaom\OneDrive\Desktop\Revisao\RevisaoModulo4\AverageCalculator\bin\Debug\net8.0\AverageCalculator.runtimeconfig.json
+C:\Users\joaom\OneDrive\Desktop\Revisao\RevisaoModulo4\AverageCalculator\bin\Debug\net8.0\AverageCalculator.dll
+C:\Users\joaom\OneDrive\Desktop\Revisao\RevisaoModulo4\AverageCalculator\bin\Debug\net8.0\AverageCalculator.pdb
+C:\Users\joaom\OneDrive\Desktop\Revisao\RevisaoModulo4\AverageCalculator\obj\Debug\net8.0\AverageCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joaom\OneDrive\Desktop\Revisao\RevisaoModulo4\AverageCalculator\obj\Debug\net8.0\AverageCalculator.AssemblyInfoInputs.cache
+C:\Users\joaom\OneDrive\Desktop\Revisao\RevisaoModulo4\AverageCalculator\obj\Debug\net8.0\AverageCalculator.AssemblyInfo.cs
+C:\Users\joaom\OneDrive\Desktop\Revisao\RevisaoModulo4\AverageCalculator\obj\Debug\net8.0\AverageCalculator.csproj.CoreCompileInputs.cache
+C:\Users\joaom\OneDrive\Desktop\Revisao\RevisaoModulo4\AverageCalculator\obj\Debug\net8.0\AverageCalculator.dll
+C:\Users\joaom\OneDrive\Desktop\Revisao\RevisaoModulo4\AverageCalculator\obj\Debug\net8.0\refint\AverageCalculator.dll
+C:\Users\joaom\OneDrive\Desktop\Revisao\RevisaoModulo4\AverageCalculator\obj\Debug\net8.0\AverageCalculator.pdb
+C:\Users\joaom\OneDrive\Desktop\Revisao\RevisaoModulo4\AverageCalculator\obj\Debug\net8.0\AverageCalculator.genruntimeconfig.cache
+C:\Users\joaom\OneDrive\Desktop\Revisao\RevisaoModulo4\AverageCalculator\obj\Debug\net8.0\ref\AverageCalculator.dll

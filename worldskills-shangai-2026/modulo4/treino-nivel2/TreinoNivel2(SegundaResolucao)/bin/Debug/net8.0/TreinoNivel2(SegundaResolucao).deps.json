@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "TreinoNivel2(SegundaResolucao)/1.0.0": {
+        "runtime": {
+          "TreinoNivel2(SegundaResolucao).dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TreinoNivel2(SegundaResolucao)/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

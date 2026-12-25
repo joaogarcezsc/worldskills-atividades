@@ -1,0 +1,14 @@
+C:\Users\joaom\OneDrive\Desktop\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\obj\Debug\net8.0\TreinoNivel2(SegundaResolucao).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joaom\OneDrive\Desktop\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\obj\Debug\net8.0\TreinoNivel2(SegundaResolucao).AssemblyInfoInputs.cache
+C:\Users\joaom\OneDrive\Desktop\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\obj\Debug\net8.0\TreinoNivel2(SegundaResolucao).AssemblyInfo.cs
+C:\Users\joaom\OneDrive\Desktop\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\obj\Debug\net8.0\TreinoNivel2(SegundaResolucao).csproj.CoreCompileInputs.cache
+C:\Users\joaom\OneDrive\Desktop\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\bin\Debug\net8.0\TreinoNivel2(SegundaResolucao).exe
+C:\Users\joaom\OneDrive\Desktop\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\bin\Debug\net8.0\TreinoNivel2(SegundaResolucao).deps.json
+C:\Users\joaom\OneDrive\Desktop\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\bin\Debug\net8.0\TreinoNivel2(SegundaResolucao).runtimeconfig.json
+C:\Users\joaom\OneDrive\Desktop\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\bin\Debug\net8.0\TreinoNivel2(SegundaResolucao).dll
+C:\Users\joaom\OneDrive\Desktop\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\bin\Debug\net8.0\TreinoNivel2(SegundaResolucao).pdb
+C:\Users\joaom\OneDrive\Desktop\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\obj\Debug\net8.0\TreinoNivel2(SegundaResolucao).dll
+C:\Users\joaom\OneDrive\Desktop\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\obj\Debug\net8.0\refint\TreinoNivel2(SegundaResolucao).dll
+C:\Users\joaom\OneDrive\Desktop\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\obj\Debug\net8.0\TreinoNivel2(SegundaResolucao).pdb
+C:\Users\joaom\OneDrive\Desktop\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\obj\Debug\net8.0\TreinoNivel2(SegundaResolucao).genruntimeconfig.cache
+C:\Users\joaom\OneDrive\Desktop\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\TreinoNivel2(SegundaResolucao)\obj\Debug\net8.0\ref\TreinoNivel2(SegundaResolucao).dll
