@@ -1,0 +1,15 @@
+C:\Users\joaom\OneDrive\Desktop\Revisao3\Revision.Control.Services\obj\Debug\net8.0\Revision.Control.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joaom\OneDrive\Desktop\Revisao3\Revision.Control.Services\obj\Debug\net8.0\Revision.Control.Services.AssemblyInfoInputs.cache
+C:\Users\joaom\OneDrive\Desktop\Revisao3\Revision.Control.Services\obj\Debug\net8.0\Revision.Control.Services.AssemblyInfo.cs
+C:\Users\joaom\OneDrive\Desktop\Revisao3\Revision.Control.Services\obj\Debug\net8.0\Revision.Control.Services.csproj.CoreCompileInputs.cache
+C:\Users\joaom\OneDrive\Desktop\Revisao3\Revision.Control.Services\obj\Debug\net8.0\Revision.Control.Services.csproj.AssemblyReference.cache
+C:\Users\joaom\OneDrive\Desktop\Revisao3\Revision.Control.Services\bin\Debug\net8.0\Revision.Control.Services.deps.json
+C:\Users\joaom\OneDrive\Desktop\Revisao3\Revision.Control.Services\bin\Debug\net8.0\Revision.Control.Services.dll
+C:\Users\joaom\OneDrive\Desktop\Revisao3\Revision.Control.Services\bin\Debug\net8.0\Revision.Control.Services.pdb
+C:\Users\joaom\OneDrive\Desktop\Revisao3\Revision.Control.Services\bin\Debug\net8.0\Revision.Control.Contracts.dll
+C:\Users\joaom\OneDrive\Desktop\Revisao3\Revision.Control.Services\bin\Debug\net8.0\Revision.Control.Contracts.pdb
+C:\Users\joaom\OneDrive\Desktop\Revisao3\Revision.Control.Services\obj\Debug\net8.0\Revision.44B0275A.Up2Date
+C:\Users\joaom\OneDrive\Desktop\Revisao3\Revision.Control.Services\obj\Debug\net8.0\Revision.Control.Services.dll
+C:\Users\joaom\OneDrive\Desktop\Revisao3\Revision.Control.Services\obj\Debug\net8.0\refint\Revision.Control.Services.dll
+C:\Users\joaom\OneDrive\Desktop\Revisao3\Revision.Control.Services\obj\Debug\net8.0\Revision.Control.Services.pdb
+C:\Users\joaom\OneDrive\Desktop\Revisao3\Revision.Control.Services\obj\Debug\net8.0\ref\Revision.Control.Services.dll
